@@ -1,6 +1,6 @@
 {% set name = "seamm-util" %}
-{% set version = "2026.12.19" %}
-{% set sha256 = "a43f9876c385184a8cff4282f86b8e2a3c553bd55714952be6437c949731c5f0" %}
+{% set version = "2026.12.20" %}
+{% set sha256 = "df327f37319176b153715274b881ab56d4e0e889e5448ac0351fba5ab5ca0e99" %}
 
 
 package:
